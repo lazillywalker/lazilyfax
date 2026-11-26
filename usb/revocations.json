@@ -1,0 +1,8 @@
+{
+  "payload": {
+    "kind": "lazilysoft-usb-revocations-v1",
+    "issued_at": 1795701546,
+    "revoked_sha256": []
+  },
+  "signature": "V1i0XRtK7CM7SvYwBH5wTokcgfs8KK49t8MY2L2jzuxdZzoQy7SXKGlcQ/NpWNPClTI1IAiMlnQBo1AyatTjAw=="
+}
